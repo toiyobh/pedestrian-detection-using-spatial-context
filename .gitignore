@@ -1,0 +1,19 @@
+# Datasets and everything derived from raw frames stay out of the repo
+# (JAAD / PIE videos are ~72 GB and come with their own download terms).
+data/
+videos/
+features/
+models/
+hf_cache/
+logs/
+ann/
+*.mp4
+!docs/spatial_context_demo.mp4
+*.zip
+*.pkl
+*.npz
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

@@ -113,5 +113,3 @@ Extraction and training are resumable: re-running skips finished videos and runs
 * Dong, *Pedestrian Cross Forecasting with Hybrid Feature Fusion*, ACML 2024 (location and distance cues).
 * Rasouli et al., JAAD (ICCVW 2017) and PIE (ICCV 2019) datasets; Kotseruba et al., benchmark (WACV 2021).
 * Xie et al., SegFormer (NeurIPS 2021); Yang et al., Depth Anything V2 (NeurIPS 2024).
-#   p e d e s t r i a n - d e t e c t i o n - u s i n g - s p a t i a l - c o n t e x t  
- 
